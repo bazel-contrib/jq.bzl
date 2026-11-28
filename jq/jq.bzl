@@ -122,7 +122,7 @@ genrule(
     name = "case_genrule",
     srcs = ["a.json"],
     outs = ["genrule_output.json"],
-    cmd = "$(JQ_BIN) '.' $(location a.json) > $@",
+    cmd = "$(JQ_BIN) '.' $(execpath a.json) > $@",
     toolchains = ["@jq_toolchains//:resolved_toolchain"],
 )
 ```
