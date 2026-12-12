@@ -1,0 +1,2 @@
+# Keep the checkout-only Buildifier target out of release archives.
+.github/workflows/BUILD.bazel export-ignore
