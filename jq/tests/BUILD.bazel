@@ -1,6 +1,7 @@
 load("@bazel_lib//lib:diff_test.bzl", "diff_test")
 load("@bazel_lib//lib:testing.bzl", "assert_contains")
 load("//jq:jq.bzl", "jq", "jq_test")
+load(":platforms_test.bzl", "platforms_use_no_aliases_test")
 
 exports_files([
     "a_pretty.json",
@@ -231,3 +232,5 @@ jq_test(
     filter_file1 = "foo_filter.jq",
     filter_file2 = "foo_filter.jq",
 )
+
+platforms_use_no_aliases_test(name = "platforms_use_no_aliases_test")
